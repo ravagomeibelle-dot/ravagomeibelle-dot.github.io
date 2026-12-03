@@ -75,3 +75,9 @@ p { max-width: 65ch; }
 footer { padding-bottom: 2rem; color: var(--muted); font-size: 0.9rem; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.featured { grid-column: 1 / -1; }
+.shots { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); margin: 1rem 0; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 10px; }
+.shots figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.4rem; }
